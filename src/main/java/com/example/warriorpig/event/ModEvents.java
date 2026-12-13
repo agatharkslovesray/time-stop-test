@@ -15,7 +15,7 @@ public class ModEvents {
     public static void onPigAttacked(LivingAttackEvent event) {
         if (event.getEntity().level().isClientSide) return;
 
-        if (event.getEntity() instanceof Pig pig && !(pig instanceof WarriorPigEntity)) {
+        if (event.getEntity() instanceof Pig pig && !(event.getEntity() instanceof WarriorPigEntity)) {
             if (event.getSource().getEntity() instanceof Player attacker) {
                 event.setCanceled(true);
 
